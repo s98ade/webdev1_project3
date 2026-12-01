@@ -19,7 +19,7 @@ This project is an iteration of the AJAX application of the second project. The 
 ![Wireframe](img/wireframe_proj3.png)
 
 ## Web links
-**Published application:** 
+**Published application:** https://illustrious-profiterole-7d3945.netlify.app/
 **Data source:** https://www.omdbapi.com/
 **Library:** https://jquery.com/
 
